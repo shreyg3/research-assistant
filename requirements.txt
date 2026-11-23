@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain
+langchain-openai
+tavily-python
+pydantic
+python-dotenv
+pytest
+httpx
